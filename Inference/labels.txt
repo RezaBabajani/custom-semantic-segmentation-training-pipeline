@@ -1,0 +1,28 @@
+__ignore__
+B bumper
+B glass
+BL door
+BL light
+BR door
+BR light
+F bumper
+F glass
+FL door
+FL light
+FR door
+FR light
+Hood
+L mirror
+R mirror
+Tailgate
+Wheel
+BL wing
+FL wing
+BR window
+FR window
+BL window
+FL window
+BR wing
+FR wing
+R sills
+L sills
